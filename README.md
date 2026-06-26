@@ -1,4 +1,4 @@
- ##Parallel Radix Sort using MPI
+## Parallel Radix Sort using MPI
 
 A distributed-memory parallel implementation of LSD (Least Significant Digit) 
 Radix Sort written in C using MPI (Message Passing Interface). The algorithm 
